@@ -1,0 +1,5 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"H:/NewGame/NewGame/Content/background.jpg","H:/NewGame/NewGame/Content/bin/Windows/Content/background.xnb","TextureProcessor","Texture2DContent",8622,201385,0.5699421
+"H:/NewGame/NewGame/Content/GameOver.png","H:/NewGame/NewGame/Content/bin/Windows/Content/GameOver.xnb","TextureProcessor","Texture2DContent",1566,201013,0.0399947
+"H:/NewGame/NewGame/Content/obstacle1.png","H:/NewGame/NewGame/Content/bin/Windows/Content/obstacle1.xnb","TextureProcessor","Texture2DContent",15288,21285,0.0100008
+"H:/NewGame/NewGame/Content/walk.png","H:/NewGame/NewGame/Content/bin/Windows/Content/walk.xnb","TextureProcessor","Texture2DContent",89713,393301,0.0399971
